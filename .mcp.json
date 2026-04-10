@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "unity-meta-mcp": {
+      "command": "uv",
+      "args": ["run", "python", "main.py"]
+    }
+  }
+}
